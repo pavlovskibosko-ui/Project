@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup><ProjectReference Include="../TechManager.Domain/TechManager.Domain.csproj" /></ItemGroup>
+</Project>
