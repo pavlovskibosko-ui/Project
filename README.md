@@ -1,6 +1,10 @@
-# TechManager Web
+# TechManager — Web Application
 
-A student project for **Software Design and Testing**: manual device inventory, software-update history, diagnostics, dashboard and shared user access. This is a web application, not Windows Forms. The original desktop implementation is preserved on the GitHub `main` branch.
+A student project for **Software Design and Testing**: manual device inventory, software-update history, diagnostics, dashboard and shared user access. **TechManager is now a web application**, built with ASP.NET Core Web API and React.js. The original Windows Forms implementation is preserved separately.
+
+## Original desktop version (legacy)
+
+The [legacy-desktop branch](https://github.com/pavlovskibosko-ui/Project/tree/legacy-desktop) contains the original desktop project, with its own source code, SQL script and installation instructions. The setup below applies only to the current web version.
 
 ## Features / functional modules
 
@@ -21,7 +25,7 @@ Prerequisites:
 - SQL Server Express (running as `localhost\SQLEXPRESS`) or another SQL Server instance and permissions to create the new database.
 - Node.js 22+ and npm; two PowerShell terminals.
 
-Clone the migration branch, **not main**:
+Clone the web migration branch for the current web version:
 
 ```powershell
 git clone -b web-migration https://github.com/pavlovskibosko-ui/Project.git
